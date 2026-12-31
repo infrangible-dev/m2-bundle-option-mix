@@ -55,7 +55,7 @@ class SelectionPriceListProviderInterface
         }
 
         return $searchMin ?
-            $this->priceList->fillWithCheapest($bundleProduct, $result, (bool)$useRegularPrice) :
-            $this->priceList->fillWithMostExpensive($bundleProduct, $result, (bool)$useRegularPrice);
+            $this->priceList->fillWithCheapest($bundleProduct, $result, $useRegularPrice) :
+            $this->priceList->fillWithMostExpensive($bundleProduct, $result, $useRegularPrice);
     }
 }
