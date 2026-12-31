@@ -1,0 +1,30 @@
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+& when (@media-common = true) {
+    .bundle-mix {
+        // the quantity replaces the checkbox, which stays in the form
+        .bundle-mix-choice {
+            .lib-visually-hidden();
+        }
+
+        .bundle-mix-control {
+            display: inline-flex;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .bundle-mix-button {
+            min-width: 36px;
+            padding: 0;
+        }
+
+        .bundle-mix-quantity {
+            text-align: center;
+            width: 56px;
+        }
+    }
+}
