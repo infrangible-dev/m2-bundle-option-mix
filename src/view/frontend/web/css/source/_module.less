@@ -26,5 +26,24 @@
             text-align: center;
             width: 56px;
         }
+
+        //  the name stays next to its quantity
+        .bundle-options-wrapper .field.choice.bundle-mix-row {
+            align-items: center;
+            display: flex;
+
+            .bundle-mix-quantity {
+                margin-top: 0;
+            }
+
+            .label {
+                flex: 1;
+                margin-left: 0;
+            }
+        }
+
+        .bundle-mix-message[hidden] {
+            display: none;
+        }
     }
 }

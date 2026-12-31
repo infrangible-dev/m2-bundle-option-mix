@@ -64,6 +64,7 @@ define([
 
             field.input = input.val(this._getStartQuantity(field));
 
+            choice.parent().addClass('bundle-mix-row');
             choice.addClass('bundle-mix-choice').attr({tabindex: -1, 'aria-hidden': true}).after(
                 $('<span>', {'class': 'bundle-mix-control'}).append(
                     this._createButton(field, -1, '−', $t('Decrease')),

@@ -24,7 +24,8 @@ Bundles without these values stay as they are.
 ## Limitations
 
 - The product page part is built for the standard Magento frontend (Luma and Luma-based themes).
-- Sorting and filtering by price in product lists use the price index of Magento, which does not know the minimum.
+- Sorting and filtering by price in product lists use the price index of Magento, which does not know the minimum. The
+  same applies to the price range of the GraphQL API.
 - An option with only one choice needs no selection in Magento, so it gets no quantity field. Use at least two choices.
 - Carts keep their content if the numbers of a bundle are changed later.
 
