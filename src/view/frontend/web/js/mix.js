@@ -31,7 +31,9 @@ define([
             this.element.addClass('bundle-mix');
 
             this.fields = this.element.find(this.options.choiceSelector).map(function () {
-                return self._createField($(this));
+                const match = /^bundle_option\[(\d+)]\[(\d+)]$/.exec(this.name);
+
+                return match ? self._createField($(this), match[1], match[2]) : null;
             }).get();
 
             // the prices can be ready before or after this script
@@ -43,16 +45,12 @@ define([
          * Adds the quantity field to a choice.
          *
          * @param {jQuery} choice
-         * @return {Object|null}
+         * @param {string} optionId
+         * @param {string} selectionId
+         * @return {Object}
          */
-        _createField: function (choice) {
-            const match = /^bundle_option\[(\d+)]\[(\d+)]$/.exec(choice.attr('name'));
-
-            if (!match) {
-                return null;
-            }
-
-            const field = {choice: choice, optionId: match[1], selectionId: match[2]},
+        _createField: function (choice, optionId, selectionId) {
+            const field = {choice: choice, optionId: optionId, selectionId: selectionId},
                 label = choice.siblings('label').first(),
                 input = $('<input>', {
                     type: 'number',
