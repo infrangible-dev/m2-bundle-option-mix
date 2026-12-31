@@ -191,6 +191,7 @@ class PriceList
      */
     private function getValue(BundleSelectionPrice $price): float
     {
-        return (float)$price->getAmount()->getValue();
+        // Magento can keep the value as text
+        return $price->getAmount()->getValue() + 0.0;
     }
 }
