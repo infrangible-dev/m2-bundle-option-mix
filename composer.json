@@ -2,7 +2,7 @@
     "name": "infrangible/m2-bundle-option-mix",
     "description": "Lets customers fill a bundle product freely, for example a crate of 12 bottles, with a minimum and maximum number of pieces.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "MIT",
     "keywords": [
         "Magento",
@@ -30,7 +30,8 @@
         "magento/framework": "~103.0.6",
         "magento/module-bundle": "~101.0.6",
         "magento/module-catalog": "~104.0.6",
-        "magento/module-eav": "~102.1.6"
+        "magento/module-eav": "~102.1.6",
+        "magento/zend-db": "~1.16.0"
     },
     "autoload": {
         "files": [

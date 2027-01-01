@@ -12,4 +12,22 @@
     <type name="Magento\Bundle\Pricing\Adjustment\SelectionPriceListProviderInterface">
         <plugin name="infrangible_bundle_option_mix" type="Infrangible\BundleOptionMix\Plugin\Bundle\Pricing\Adjustment\SelectionPriceListProviderInterface"/>
     </type>
+    <!-- saving other limits updates the price index -->
+    <type name="Magento\Catalog\Helper\Product">
+        <arguments>
+            <argument name="reindexPriceIndexerData" xsi:type="array">
+                <item name="byDataChange" xsi:type="array">
+                    <item name="bundle_mix_minimum" xsi:type="string">bundle_mix_minimum</item>
+                    <item name="bundle_mix_maximum" xsi:type="string">bundle_mix_maximum</item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Magento\Catalog\Model\ResourceModel\Product\Indexer\Price\BasePriceModifier">
+        <arguments>
+            <argument name="priceModifiers" xsi:type="array">
+                <item name="infrangible_bundle_option_mix" xsi:type="object">Infrangible\BundleOptionMix\Model\Indexer\PriceModifier</item>
+            </argument>
+        </arguments>
+    </type>
 </config>

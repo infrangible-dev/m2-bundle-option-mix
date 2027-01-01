@@ -20,12 +20,13 @@ Bundles without these values stay as they are.
 - The numbers apply to one bundle. Customers who order two crates with a different content add them one after the other.
 - The number of pieces is also checked when the bundle is added to the cart, also with the APIs.
 - The "From" price is the price of the cheapest allowed content, and the "To" price the one of the most expensive.
+- Sorting and filtering by price in product lists use the same prices, including the tier prices of the choices.
 
 ## Limitations
 
-- The product page part is built for the standard Magento frontend (Luma and Luma-based themes).
-- Sorting and filtering by price in product lists use the price index of Magento, which does not know the minimum. The
-  same applies to the price range of the GraphQL API.
+- The product page part is built for the standard Magento frontend (Luma and Luma-based themes). For
+  the Hyvä theme, there is a separate module, see above.
+- The price range of the GraphQL API does not know the minimum.
 - An option with only one choice needs no selection in Magento, so it gets no quantity field. Use at least two choices.
 - Carts keep their content if the numbers of a bundle are changed later.
 
@@ -33,6 +34,8 @@ Bundles without these values stay as they are.
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer
 - PHP 8.1 or newer
+
+For the Hyvä theme: [Infrangible Bundle Option Mix Hyvä](https://www.infrangible.dev/modules/bundle-option-mix-hyva).
 
 ## Installation
 
